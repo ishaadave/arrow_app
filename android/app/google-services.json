@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310665395517",
+    "project_id": "arrow-app-9e08d",
+    "storage_bucket": "arrow-app-9e08d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310665395517:android:53d868a6006bc70fb91954",
+        "android_client_info": {
+          "package_name": "com.omegasteels.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9dhHjXBxFwd5fi_n2D84-j2a1GSNdeDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
